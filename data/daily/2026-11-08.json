@@ -1,0 +1,237 @@
+{
+ "date": "2026-11-08",
+ "accounts": [
+  {
+   "accountId": "mp_demo1",
+   "platform": "wechat_mp",
+   "accountName": "教研前线",
+   "fansTotal": 86112,
+   "fansNet": 36,
+   "fansEstimated": false,
+   "postCount": 2,
+   "privateDomain": 10,
+   "contents": [
+    {
+     "id": "6061269992306517726",
+     "title": "同样的内容换个标题差三倍",
+     "publishTime": "2026-11-08 18:27",
+     "type": "article",
+     "views": 2742,
+     "likes": 104,
+     "comments": 7,
+     "collects": 70,
+     "shares": 80,
+     "follows": 5,
+     "url": "https://example.com/demo/411644"
+    },
+    {
+     "id": "8263591663550872714",
+     "title": "排版这件事一次做对就够",
+     "publishTime": "2026-11-08 21:44",
+     "type": "article",
+     "views": 4127,
+     "likes": 283,
+     "comments": 44,
+     "collects": 84,
+     "shares": 211,
+     "follows": 47,
+     "url": "https://example.com/demo/553301"
+    }
+   ]
+  },
+  {
+   "accountId": "mp_demo2",
+   "platform": "wechat_mp",
+   "accountName": "智研圆桌",
+   "fansTotal": 35105,
+   "fansNet": 18,
+   "fansEstimated": false,
+   "postCount": 1,
+   "privateDomain": 0,
+   "contents": [
+    {
+     "id": "5608827416076764436",
+     "title": "别急着追热点先看留存",
+     "publishTime": "2026-11-08 09:52",
+     "type": "article",
+     "views": 3576,
+     "likes": 267,
+     "comments": 43,
+     "collects": 278,
+     "shares": 132,
+     "follows": 89,
+     "url": "https://example.com/demo/505030"
+    }
+   ]
+  },
+  {
+   "accountId": "xhs_demo1",
+   "platform": "xiaohongshu",
+   "accountName": "小鹿",
+   "fansTotal": 12097,
+   "fansNet": 5,
+   "fansEstimated": false,
+   "postCount": 1,
+   "privateDomain": 3,
+   "contents": [
+    {
+     "id": "9384601093997872381",
+     "title": "把评论当选题库用",
+     "publishTime": "2026-11-08 10:58",
+     "type": "note",
+     "views": 3233,
+     "likes": 58,
+     "comments": 3,
+     "collects": 67,
+     "shares": 25,
+     "follows": 4,
+     "url": "https://example.com/demo/924857"
+    }
+   ]
+  },
+  {
+   "accountId": "xhs_demo2",
+   "platform": "xiaohongshu",
+   "accountName": "阿柚",
+   "fansTotal": 8124,
+   "fansNet": 0,
+   "fansEstimated": false,
+   "postCount": 1,
+   "privateDomain": 0,
+   "contents": [
+    {
+     "id": "9516384810772923442",
+     "title": "三条经验少走两年弯路",
+     "publishTime": "2026-11-08 21:19",
+     "type": "note",
+     "views": 4805,
+     "likes": 178,
+     "comments": 30,
+     "collects": 209,
+     "shares": 92,
+     "follows": 31,
+     "url": "https://example.com/demo/582628"
+    }
+   ]
+  },
+  {
+   "accountId": "xhs_demo3",
+   "platform": "xiaohongshu",
+   "accountName": "柠檬",
+   "fansTotal": 9170,
+   "fansNet": 26,
+   "fansEstimated": false,
+   "postCount": 3,
+   "privateDomain": 0,
+   "contents": [
+    {
+     "id": "8753939522278731024",
+     "title": "排版这件事一次做对就够",
+     "publishTime": "2026-11-08 15:23",
+     "type": "note",
+     "views": 2321,
+     "likes": 129,
+     "comments": 8,
+     "collects": 60,
+     "shares": 46,
+     "follows": 21,
+     "url": "https://example.com/demo/586520"
+    },
+    {
+     "id": "7057752994438162668",
+     "title": "别急着追热点先看留存",
+     "publishTime": "2026-11-08 11:45",
+     "type": "note",
+     "views": 539,
+     "likes": 14,
+     "comments": 0,
+     "collects": 12,
+     "shares": 4,
+     "follows": 0,
+     "url": "https://example.com/demo/848489"
+    },
+    {
+     "id": "1216948906809195965",
+     "title": "数据不好看的时候先查这三项",
+     "publishTime": "2026-11-08 13:20",
+     "type": "note",
+     "views": 3498,
+     "likes": 57,
+     "comments": 16,
+     "collects": 33,
+     "shares": 18,
+     "follows": 18,
+     "url": "https://example.com/demo/347319"
+    }
+   ]
+  },
+  {
+   "accountId": "dy_demo1",
+   "platform": "douyin",
+   "accountName": "豆豆",
+   "fansTotal": 2824,
+   "fansNet": 1,
+   "fansEstimated": false,
+   "postCount": 0,
+   "privateDomain": 0,
+   "contents": []
+  },
+  {
+   "accountId": "zh_demo1",
+   "platform": "zhihu",
+   "accountName": "老学长",
+   "fansTotal": 7046,
+   "fansNet": 8,
+   "fansEstimated": false,
+   "postCount": 0,
+   "privateDomain": 9,
+   "contents": []
+  },
+  {
+   "accountId": "ch_demo1",
+   "platform": "channels",
+   "accountName": "柠檬科研笔记",
+   "fansTotal": 56021,
+   "fansNet": 3,
+   "fansEstimated": false,
+   "postCount": 0,
+   "privateDomain": 10,
+   "contents": []
+  }
+ ],
+ "meta": {
+  "sources": {
+   "wechat_mp": "ok",
+   "xiaohongshu": "ok",
+   "douyin": "ok",
+   "zhihu": "ok",
+   "channels": "ok"
+  },
+  "warnings": [
+   "这是示例数据，不是真实采集结果"
+  ],
+  "isFinal": true,
+  "sample": true,
+  "accountStatus": {
+   "mp_demo1": "demo",
+   "mp_demo2": "demo",
+   "xhs_demo1": "demo",
+   "xhs_demo2": "demo",
+   "xhs_demo3": "demo",
+   "dy_demo1": "demo",
+   "zh_demo1": "demo",
+   "ch_demo1": "demo"
+  },
+  "noContent": [
+   "抖音",
+   "视频号"
+  ]
+ },
+ "privateDomainTotal": 32,
+ "privateDomainByPlatform": {
+  "wechat_mp": 10,
+  "xiaohongshu": 3,
+  "zhihu": 9,
+  "channels": 10
+ }
+}

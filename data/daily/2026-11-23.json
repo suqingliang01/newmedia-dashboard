@@ -1,0 +1,262 @@
+{
+ "date": "2026-11-23",
+ "accounts": [
+  {
+   "accountId": "mp_demo1",
+   "platform": "wechat_mp",
+   "accountName": "教研前线",
+   "fansTotal": 86584,
+   "fansNet": 58,
+   "fansEstimated": false,
+   "postCount": 1,
+   "privateDomain": 12,
+   "contents": [
+    {
+     "id": "4481039785544884097",
+     "title": "为什么我不再手写索引",
+     "publishTime": "2026-11-23 19:11",
+     "type": "article",
+     "views": 4891,
+     "likes": 99,
+     "comments": 5,
+     "collects": 116,
+     "shares": 25,
+     "follows": 27,
+     "url": "https://example.com/demo/862589"
+    }
+   ]
+  },
+  {
+   "accountId": "mp_demo2",
+   "platform": "wechat_mp",
+   "accountName": "智研圆桌",
+   "fansTotal": 35544,
+   "fansNet": 1,
+   "fansEstimated": false,
+   "postCount": 2,
+   "privateDomain": 8,
+   "contents": [
+    {
+     "id": "7991519632100850367",
+     "title": "同一天两个账号别加在一起",
+     "publishTime": "2026-11-23 08:30",
+     "type": "article",
+     "views": 2976,
+     "likes": 52,
+     "comments": 13,
+     "collects": 51,
+     "shares": 41,
+     "follows": 6,
+     "url": "https://example.com/demo/860971"
+    },
+    {
+     "id": "8375024869468690121",
+     "title": "为什么我不再手写索引",
+     "publishTime": "2026-11-23 14:33",
+     "type": "article",
+     "views": 1234,
+     "likes": 72,
+     "comments": 10,
+     "collects": 78,
+     "shares": 42,
+     "follows": 14,
+     "url": "https://example.com/demo/858898"
+    }
+   ]
+  },
+  {
+   "accountId": "xhs_demo1",
+   "platform": "xiaohongshu",
+   "accountName": "小鹿",
+   "fansTotal": 12498,
+   "fansNet": 28,
+   "fansEstimated": false,
+   "postCount": 2,
+   "privateDomain": 0,
+   "contents": [
+    {
+     "id": "5561578792754719189",
+     "title": "别急着追热点先看留存",
+     "publishTime": "2026-11-23 20:45",
+     "type": "note",
+     "views": 755,
+     "likes": 26,
+     "comments": 2,
+     "collects": 8,
+     "shares": 11,
+     "follows": 5,
+     "url": "https://example.com/demo/626423"
+    },
+    {
+     "id": "6816223616177172420",
+     "title": "我踩过的三个坑",
+     "publishTime": "2026-11-23 22:30",
+     "type": "note",
+     "views": 2760,
+     "likes": 162,
+     "comments": 26,
+     "collects": 150,
+     "shares": 94,
+     "follows": 17,
+     "url": "https://example.com/demo/526816"
+    }
+   ]
+  },
+  {
+   "accountId": "xhs_demo2",
+   "platform": "xiaohongshu",
+   "accountName": "阿柚",
+   "fansTotal": 8471,
+   "fansNet": -1,
+   "fansEstimated": false,
+   "postCount": 1,
+   "privateDomain": 8,
+   "contents": [
+    {
+     "id": "5873588904022980288",
+     "title": "数据不好看的时候先查这三项",
+     "publishTime": "2026-11-23 13:10",
+     "type": "note",
+     "views": 1304,
+     "likes": 73,
+     "comments": 16,
+     "collects": 63,
+     "shares": 25,
+     "follows": 25,
+     "url": "https://example.com/demo/449525"
+    }
+   ]
+  },
+  {
+   "accountId": "xhs_demo3",
+   "platform": "xiaohongshu",
+   "accountName": "柠檬",
+   "fansTotal": 9649,
+   "fansNet": 50,
+   "fansEstimated": false,
+   "postCount": 2,
+   "privateDomain": 9,
+   "contents": [
+    {
+     "id": "9289699752384066142",
+     "title": "把评论当选题库用",
+     "publishTime": "2026-11-23 15:04",
+     "type": "note",
+     "views": 444,
+     "likes": 17,
+     "comments": 1,
+     "collects": 6,
+     "shares": 3,
+     "follows": 3,
+     "url": "https://example.com/demo/311196"
+    },
+    {
+     "id": "3399775349867811284",
+     "title": "同样的内容换个标题差三倍",
+     "publishTime": "2026-11-23 17:19",
+     "type": "note",
+     "views": 2343,
+     "likes": 160,
+     "comments": 18,
+     "collects": 168,
+     "shares": 63,
+     "follows": 27,
+     "url": "https://example.com/demo/937200"
+    }
+   ]
+  },
+  {
+   "accountId": "dy_demo1",
+   "platform": "douyin",
+   "accountName": "豆豆",
+   "fansTotal": 2878,
+   "fansNet": 2,
+   "fansEstimated": false,
+   "postCount": 0,
+   "privateDomain": 0,
+   "contents": []
+  },
+  {
+   "accountId": "zh_demo1",
+   "platform": "zhihu",
+   "accountName": "老学长",
+   "fansTotal": 7156,
+   "fansNet": 12,
+   "fansEstimated": false,
+   "postCount": 2,
+   "privateDomain": 0,
+   "contents": [
+    {
+     "id": "6891325389486347379",
+     "title": "一个人管五个号的时间表",
+     "publishTime": "2026-11-23 19:05",
+     "type": "answer",
+     "views": 657,
+     "likes": 13,
+     "comments": 3,
+     "collects": 5,
+     "shares": 9,
+     "follows": 1,
+     "url": "https://example.com/demo/631417"
+    },
+    {
+     "id": "1857863478013114459",
+     "title": "数据不好看的时候先查这三项",
+     "publishTime": "2026-11-23 19:01",
+     "type": "answer",
+     "views": 4938,
+     "likes": 198,
+     "comments": 19,
+     "collects": 110,
+     "shares": 46,
+     "follows": 63,
+     "url": "https://example.com/demo/383860"
+    }
+   ]
+  },
+  {
+   "accountId": "ch_demo1",
+   "platform": "channels",
+   "accountName": "柠檬科研笔记",
+   "fansTotal": 56063,
+   "fansNet": 6,
+   "fansEstimated": false,
+   "postCount": 0,
+   "privateDomain": 0,
+   "contents": []
+  }
+ ],
+ "meta": {
+  "sources": {
+   "wechat_mp": "ok",
+   "xiaohongshu": "ok",
+   "douyin": "ok",
+   "zhihu": "ok",
+   "channels": "ok"
+  },
+  "warnings": [
+   "这是示例数据，不是真实采集结果"
+  ],
+  "isFinal": true,
+  "sample": true,
+  "accountStatus": {
+   "mp_demo1": "demo",
+   "mp_demo2": "demo",
+   "xhs_demo1": "demo",
+   "xhs_demo2": "demo",
+   "xhs_demo3": "demo",
+   "dy_demo1": "demo",
+   "zh_demo1": "demo",
+   "ch_demo1": "demo"
+  },
+  "noContent": [
+   "抖音",
+   "视频号"
+  ]
+ },
+ "privateDomainTotal": 37,
+ "privateDomainByPlatform": {
+  "wechat_mp": 20,
+  "xiaohongshu": 17
+ }
+}

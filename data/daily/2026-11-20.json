@@ -1,0 +1,289 @@
+{
+ "date": "2026-11-20",
+ "accounts": [
+  {
+   "accountId": "mp_demo1",
+   "platform": "wechat_mp",
+   "accountName": "教研前线",
+   "fansTotal": 86450,
+   "fansNet": 51,
+   "fansEstimated": false,
+   "postCount": 3,
+   "privateDomain": 0,
+   "contents": [
+    {
+     "id": "2282656518165916581",
+     "title": "为什么我不再手写索引",
+     "publishTime": "2026-11-20 09:59",
+     "type": "article",
+     "views": 2705,
+     "likes": 157,
+     "comments": 45,
+     "collects": 66,
+     "shares": 43,
+     "follows": 19,
+     "url": "https://example.com/demo/589702"
+    },
+    {
+     "id": "6045500889495070713",
+     "title": "同一天两个账号别加在一起",
+     "publishTime": "2026-11-20 09:19",
+     "type": "article",
+     "views": 3008,
+     "likes": 73,
+     "comments": 4,
+     "collects": 68,
+     "shares": 39,
+     "follows": 23,
+     "url": "https://example.com/demo/486417"
+    },
+    {
+     "id": "6052970847449989843",
+     "title": "复盘：这个月哪条最值钱",
+     "publishTime": "2026-11-20 11:22",
+     "type": "article",
+     "views": 3306,
+     "likes": 122,
+     "comments": 13,
+     "collects": 90,
+     "shares": 77,
+     "follows": 21,
+     "url": "https://example.com/demo/742634"
+    }
+   ]
+  },
+  {
+   "accountId": "mp_demo2",
+   "platform": "wechat_mp",
+   "accountName": "智研圆桌",
+   "fansTotal": 35438,
+   "fansNet": 35,
+   "fansEstimated": false,
+   "postCount": 2,
+   "privateDomain": 0,
+   "contents": [
+    {
+     "id": "4417457114543998119",
+     "title": "一篇讲清选题从哪来",
+     "publishTime": "2026-11-20 19:36",
+     "type": "article",
+     "views": 3436,
+     "likes": 107,
+     "comments": 24,
+     "collects": 76,
+     "shares": 54,
+     "follows": 30,
+     "url": "https://example.com/demo/211169"
+    },
+    {
+     "id": "2423148176987355591",
+     "title": "把评论当选题库用",
+     "publishTime": "2026-11-20 20:21",
+     "type": "article",
+     "views": 1696,
+     "likes": 101,
+     "comments": 12,
+     "collects": 60,
+     "shares": 28,
+     "follows": 6,
+     "url": "https://example.com/demo/919162"
+    }
+   ]
+  },
+  {
+   "accountId": "xhs_demo1",
+   "platform": "xiaohongshu",
+   "accountName": "小鹿",
+   "fansTotal": 12462,
+   "fansNet": 30,
+   "fansEstimated": false,
+   "postCount": 3,
+   "privateDomain": 3,
+   "contents": [
+    {
+     "id": "9397100344597209963",
+     "title": "同一天两个账号别加在一起",
+     "publishTime": "2026-11-20 14:15",
+     "type": "note",
+     "views": 12891,
+     "likes": 906,
+     "comments": 213,
+     "collects": 949,
+     "shares": 350,
+     "follows": 158,
+     "url": "https://example.com/demo/154782"
+    },
+    {
+     "id": "1076920340391498208",
+     "title": "数据不好看的时候先查这三项",
+     "publishTime": "2026-11-20 10:34",
+     "type": "note",
+     "views": 1288,
+     "likes": 91,
+     "comments": 4,
+     "collects": 71,
+     "shares": 65,
+     "follows": 25,
+     "url": "https://example.com/demo/659971"
+    },
+    {
+     "id": "7674075918787882456",
+     "title": "排版这件事一次做对就够",
+     "publishTime": "2026-11-20 13:37",
+     "type": "note",
+     "views": 4426,
+     "likes": 174,
+     "comments": 28,
+     "collects": 68,
+     "shares": 91,
+     "follows": 68,
+     "url": "https://example.com/demo/485536"
+    }
+   ]
+  },
+  {
+   "accountId": "xhs_demo2",
+   "platform": "xiaohongshu",
+   "accountName": "阿柚",
+   "fansTotal": 8432,
+   "fansNet": 37,
+   "fansEstimated": false,
+   "postCount": 1,
+   "privateDomain": 12,
+   "contents": [
+    {
+     "id": "3640038672632731367",
+     "title": "月底必做的一次对账",
+     "publishTime": "2026-11-20 22:50",
+     "type": "note",
+     "views": 3009,
+     "likes": 134,
+     "comments": 28,
+     "collects": 82,
+     "shares": 64,
+     "follows": 32,
+     "url": "https://example.com/demo/557525"
+    }
+   ]
+  },
+  {
+   "accountId": "xhs_demo3",
+   "platform": "xiaohongshu",
+   "accountName": "柠檬",
+   "fansTotal": 9523,
+   "fansNet": 47,
+   "fansEstimated": false,
+   "postCount": 1,
+   "privateDomain": 9,
+   "contents": [
+    {
+     "id": "6814011760234479935",
+     "title": "三条经验少走两年弯路",
+     "publishTime": "2026-11-20 18:52",
+     "type": "note",
+     "views": 582,
+     "likes": 36,
+     "comments": 1,
+     "collects": 41,
+     "shares": 16,
+     "follows": 4,
+     "url": "https://example.com/demo/385528"
+    }
+   ]
+  },
+  {
+   "accountId": "dy_demo1",
+   "platform": "douyin",
+   "accountName": "豆豆",
+   "fansTotal": 2871,
+   "fansNet": 6,
+   "fansEstimated": false,
+   "postCount": 0,
+   "privateDomain": 7,
+   "contents": []
+  },
+  {
+   "accountId": "zh_demo1",
+   "platform": "zhihu",
+   "accountName": "老学长",
+   "fansTotal": 7134,
+   "fansNet": 5,
+   "fansEstimated": false,
+   "postCount": 2,
+   "privateDomain": 0,
+   "contents": [
+    {
+     "id": "1772965110167560713",
+     "title": "一个人管五个号的时间表",
+     "publishTime": "2026-11-20 20:20",
+     "type": "answer",
+     "views": 3680,
+     "likes": 206,
+     "comments": 43,
+     "collects": 226,
+     "shares": 56,
+     "follows": 59,
+     "url": "https://example.com/demo/204441"
+    },
+    {
+     "id": "8847834319695871958",
+     "title": "同一天两个账号别加在一起",
+     "publishTime": "2026-11-20 18:31",
+     "type": "answer",
+     "views": 551,
+     "likes": 14,
+     "comments": 1,
+     "collects": 7,
+     "shares": 7,
+     "follows": 3,
+     "url": "https://example.com/demo/497821"
+    }
+   ]
+  },
+  {
+   "accountId": "ch_demo1",
+   "platform": "channels",
+   "accountName": "柠檬科研笔记",
+   "fansTotal": 56048,
+   "fansNet": 4,
+   "fansEstimated": false,
+   "postCount": 0,
+   "privateDomain": 9,
+   "contents": []
+  }
+ ],
+ "meta": {
+  "sources": {
+   "wechat_mp": "ok",
+   "xiaohongshu": "ok",
+   "douyin": "ok",
+   "zhihu": "ok",
+   "channels": "ok"
+  },
+  "warnings": [
+   "这是示例数据，不是真实采集结果"
+  ],
+  "isFinal": true,
+  "sample": true,
+  "accountStatus": {
+   "mp_demo1": "demo",
+   "mp_demo2": "demo",
+   "xhs_demo1": "demo",
+   "xhs_demo2": "demo",
+   "xhs_demo3": "demo",
+   "dy_demo1": "demo",
+   "zh_demo1": "demo",
+   "ch_demo1": "demo"
+  },
+  "noContent": [
+   "抖音",
+   "视频号"
+  ]
+ },
+ "privateDomainTotal": 40,
+ "privateDomainByPlatform": {
+  "xiaohongshu": 24,
+  "douyin": 7,
+  "channels": 9
+ }
+}
