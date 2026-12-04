@@ -1,0 +1,36 @@
+{
+ "_说明": "按月配置目标，跨月自动切换。新增一个月：在 months 里复制一段，改月份键和数字即可。",
+ "months": {
+  "2026-12": {
+   "label": "2026 年 12 月",
+   "targets": {
+    "posts": 120,
+    "fansNet": 1200,
+    "privateDomain": 300,
+    "conversion": 0.02,
+    "hits": 5
+   },
+   "plans": {
+    "mp_demo1": 2,
+    "mp_demo2": 1
+   }
+  }
+ },
+ "_hitRules说明": "爆款判定标准。field 可选 views / likes / collects / comments / likesCollects；未配置的平台不做判定，界面显示「—」",
+ "hitRules": {
+  "xiaohongshu": {
+   "field": "likesCollects",
+   "min": 1000,
+   "label": "赞+藏 ≥ 1,000"
+  },
+  "wechat_mp": {
+   "field": "views",
+   "min": 10000,
+   "label": "阅读 ≥ 10,000"
+  }
+ },
+ "notes": {
+  "conversion": "私域新增 ÷ 内容曝光",
+  "plans": "日更计划（篇/天）。未配置的账号按「自身本月日均」做基线监控"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "updatedAt": "2026-12-04",
+ "platforms": [
+  {
+   "key": "wechat_mp",
+   "name": "公众号",
+   "color": "#2E9E5B",
+   "metricLabel": "阅读量"
+  },
+  {
+   "key": "xiaohongshu",
+   "name": "小红书",
+   "color": "#E0353B",
+   "metricLabel": "阅读量"
+  },
+  {
+   "key": "douyin",
+   "name": "抖音",
+   "color": "#7B3FE4",
+   "metricLabel": "播放量"
+  },
+  {
+   "key": "zhihu",
+   "name": "知乎",
+   "color": "#2F6FB5",
+   "metricLabel": "阅读量"
+  },
+  {
+   "key": "channels",
+   "name": "视频号",
+   "color": "#E8930C",
+   "metricLabel": "播放量"
+  }
+ ],
+ "accounts": [
+  {
+   "id": "mp_demo1",
+   "platform": "wechat_mp",
+   "name": "教研前线",
+   "homepage": ""
+  },
+  {
+   "id": "mp_demo2",
+   "platform": "wechat_mp",
+   "name": "智研圆桌",
+   "homepage": ""
+  },
+  {
+   "id": "xhs_demo1",
+   "platform": "xiaohongshu",
+   "name": "小鹿",
+   "homepage": ""
+  },
+  {
+   "id": "xhs_demo2",
+   "platform": "xiaohongshu",
+   "name": "阿柚",
+   "homepage": ""
+  },
+  {
+   "id": "xhs_demo3",
+   "platform": "xiaohongshu",
+   "name": "柠檬",
+   "homepage": ""
+  },
+  {
+   "id": "dy_demo1",
+   "platform": "douyin",
+   "name": "豆豆",
+   "homepage": ""
+  },
+  {
+   "id": "zh_demo1",
+   "platform": "zhihu",
+   "name": "老学长",
+   "homepage": ""
+  },
+  {
+   "id": "ch_demo1",
+   "platform": "channels",
+   "name": "柠檬科研笔记",
+   "homepage": ""
+  }
+ ]
+}
