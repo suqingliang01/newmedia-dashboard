@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>个人新媒体数据看板</title>
+<link rel="stylesheet" href="assets/style.css?v=2026111106">
+<link rel="stylesheet" href="assets/ui.css?v=2026111106">
+</head>
+<body>
+<button class="side-open" id="btnSideOpen" title="展开侧栏">☰</button>
+<div class="shell">
+
+  <aside class="side">
+    <div class="brand">
+      <button class="fold-x" id="btnSide" title="折叠侧栏">‹</button>
+      <h1>个人新媒体数据看板</h1>
+      <p>五平台账号经营数据</p>
+    </div>
+    <nav class="nav" id="nav">
+      <button data-view="dashboard" class="on"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/></svg>总览</button>
+      <button data-view="accounts"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="5.5" r="2.6"/><path d="M2.8 14c.6-2.6 2.7-4 5.2-4s4.6 1.4 5.2 4"/></svg>账号</button>
+      <button data-view="content"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2.5" y="2" width="11" height="12" rx="1.4"/><path d="M5 5.5h6M5 8h6M5 10.5h4"/></svg>内容明细</button>
+      <button data-view="compare"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2.5 13.5V9M8 13.5V3.5M13.5 13.5V6.5"/></svg>平台对比</button>
+      <button data-view="ranking"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 2.5h6v3a3 3 0 01-6 0v-3z"/><path d="M5 4H3v1.5a2 2 0 002 2M11 4h2v1.5a2 2 0 01-2 2M8 8.5V11M5.5 13.5h5"/></svg>内容榜单</button>
+      <button data-view="health"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="3" width="12" height="11" rx="1.4"/><path d="M2 6.5h12M5.5 2v2.5M10.5 2v2.5"/></svg>数据完整性</button>
+    </nav>
+    <div class="side-foot">
+      <div id="footRange">—</div>
+      <div id="footUpdated">—</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar-row">
+        <div class="pagetitle" id="pageTitle">总览<small id="pageSub">—</small></div>
+        <button class="fold-f" id="btnFilters">收起筛选 ‹</button>
+        <div class="dt">
+          <select id="selYear"></select>
+          <select id="selMonth"></select>
+          <select id="selDay"></select>
+        </div>
+        <div class="quick" id="quick">
+          <button data-q="yest">昨天</button>
+          <button data-q="7" class="on">近7天</button>
+          <button data-q="30">近30天</button>
+          <button data-q="month">本月</button>
+          <button data-q="all">全部</button>
+          <button data-q="custom">自定义</button>
+        </div>
+        <div class="range-custom" id="rangeCustom">
+          <input type="date" id="dStart"><span class="sep">至</span><input type="date" id="dEnd">
+          <button id="btnApply" class="apply">应用</button>
+        </div>
+      </div>
+      <div class="topbar-row" id="pfRow">
+        <div class="chips" id="pfChips"><span class="lab">平台</span></div>
+        <div class="chips" id="acChips"><span class="lab">账号</span></div>
+      </div>
+    </header>
+
+    <main class="content">
+
+      <!-- 总览 -->
+      <section class="view on" id="v-dashboard">
+        <div class="kpis" id="kpis"></div>
+        <div class="panel">
+          <div class="panel-h">
+            <h2 id="trendTitle">粉丝总量趋势</h2><span class="sub" id="trendSub">各平台每日累计粉丝</span>
+            <div class="sw" id="swFans">
+              <button data-m="fansTotal" class="on">总粉丝</button>
+              <button data-m="fansNet">净增</button>
+              <button data-m="postCount">发布量</button>
+              <button data-m="privateDomain">私域量</button>
+              <button data-m="views">曝光</button>
+            </div>
+          </div>
+          <div class="chart" id="chTrend"></div>
+          <div class="legend" id="lgTrend"></div>
+        </div>
+        <div class="grid3">
+          <div class="panel">
+            <div class="panel-h"><h2>平台粉丝占比</h2><span class="sub">所选区间末值</span></div>
+            <div class="pd-share">
+              <div class="chart pd-donut" id="chShare"></div>
+              <div class="pd-share-list" id="shareList"></div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-h"><h2>新增私域 · 平台占比</h2><span class="sub">所选区间合计 · 仅本人</span></div>
+            <div class="pd-share">
+              <div class="chart pd-donut" id="chPdShare"></div>
+              <div class="pd-share-list" id="pdShareList"></div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-h"><h2>新增粉丝 · 平台占比</h2><span class="sub">所选区间净增合计</span></div>
+            <div class="pd-share">
+              <div class="chart pd-donut" id="chFanShare"></div>
+              <div class="pd-share-list" id="fanShareList"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 账号 -->
+      <section class="view" id="v-accounts">
+        <div class="acc-grid" id="accGrid"></div>
+      </section>
+
+      <!-- 内容明细 -->
+      <section class="view" id="v-content">
+        <div class="panel">
+          <div class="panel-h"><h2>内容明细</h2><span class="sub" id="ctSub">—</span></div>
+          <div class="tbl-wrap"><table class="dt-tbl" id="ctTbl"></table></div>
+        </div>
+      </section>
+
+      <!-- 平台对比 -->
+      <section class="view" id="v-compare">
+        <div class="panel">
+          <div class="panel-h"><h2>平台横向对比</h2><span class="sub">所选区间合计</span></div>
+          <div class="tbl-wrap"><table class="dt-tbl" id="cmpTbl"></table></div>
+        </div>
+        <div class="panel">
+          <div class="panel-h">
+            <h2>每日趋势</h2><span class="sub">按平台逐日</span>
+            <div class="sw" id="swCmp">
+              <button data-m="views" class="on">曝光</button>
+              <button data-m="fansNet">净增粉</button>
+              <button data-m="privateDomain">私域</button>
+              <button data-m="postCount">发布量</button>
+            </div>
+          </div>
+          <div class="chart" id="chCmpTrend"></div>
+          <div class="legend" id="lgCmpTrend"></div>
+        </div>
+      </section>
+
+      <!-- 榜单 -->
+      <section class="view" id="v-ranking">
+        <div class="hit-sum" id="hitSum"></div>
+        <div class="grid3">
+          <div class="panel">
+            <div class="panel-h"><h2>曝光 Top 20</h2></div>
+            <ul class="rank-list" id="rkViews"></ul>
+          </div>
+          <div class="panel">
+            <div class="panel-h"><h2>互动率 Top 20</h2></div>
+            <ul class="rank-list" id="rkEng"></ul>
+          </div>
+          <div class="panel">
+            <div class="panel-h"><h2>涨粉 Top 20</h2></div>
+            <ul class="rank-list" id="rkFans"></ul>
+          </div>
+        </div>
+        <div class="panel" style="margin-top:16px">
+          <div class="panel-h"><h2>主题表现</h2><span class="sub" id="topicSub">按标题 AI 打标聚合 · 新内容自动补标，新主题自动出现</span></div>
+          <div id="topicTable"></div>
+        </div>
+      </section>
+
+      <!-- 完整性 -->
+      <section class="view" id="v-health">
+        <div class="panel">
+          <div class="panel-h"><h2>采集状态日历</h2><span class="sub" id="hlSub">—</span></div>
+          <div class="cal" id="cal"></div>
+          <div class="legend-box">
+            <span><i style="background:#eaf0f8;border:1px solid #cfdcec"></i>全部平台完整</span>
+            <span><i style="background:#f7ecee;border:1px solid #e6cdd0"></i>部分平台缺失</span>
+            <span><i style="background:#fff;border:1px solid #e8eaee"></i>未采集</span>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-h"><h2>发布节奏监控</h2><span class="sub">公众号按日更计划；其余账号按自身本月日均 · 连续 3 天低于阈值或累计落后 15% 会预警</span></div>
+          <div id="cadence"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-h"><h2>缺失明细</h2></div>
+          <div id="missingList"></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+<div class="tip" id="tip"></div>
+<script src="assets/app.js?v=2026111106"></script>
+</body>
+</html>

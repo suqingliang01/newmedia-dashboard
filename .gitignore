@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 生成物：跑 scripts/build_offline.py 会重新产出（约 320KB，不重复提交）
+dashboard-offline.html
+
+# 本地临时
+*.log
