@@ -1,0 +1,81 @@
+/* ============================================================
+   看板自用样式（目标进度 / 爆款徽标 / 发布节奏 / 折叠等）
+   ============================================================ */
+
+/* ---------- 月度目标进度 ---------- */
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(186px,1fr));gap:10px;margin:0 0 16px}
+.goal{background:#fff;border:1px solid #eef0f3;border-radius:5px;padding:11px 13px}
+.goal-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:7px}
+.goal-h span{font-size:12px;color:#8a9099}
+.goal-h b{font-size:15px;font-weight:650;font-variant-numeric:tabular-nums}
+.goal-h b em{font-style:normal;font-size:11px;font-weight:400;color:#b0b6bf;margin-left:3px}
+.goal-bar{height:5px;background:#f0f2f5;border-radius:3px;overflow:hidden}
+.goal-bar i{display:block;height:100%;border-radius:3px;background:#2f6fb5;transition:width .4s}
+.goal-meta{display:flex;justify-content:space-between;font-size:11px;color:#b0b6bf;margin-top:6px}
+.goal.warn .goal-bar i{background:#d98324}
+.goal.bad .goal-bar i{background:#b3202a}
+.goal.done .goal-bar i{background:#2f6fb5}
+@media(max-width:760px){.goals{grid-template-columns:repeat(2,1fr)}}
+
+/* 爆款徽标 */
+.hit-badge{display:inline-block;font-size:10.5px;line-height:1;padding:3px 6px;margin-left:6px;
+  background:#b3202a;color:#fff;border-radius:3px;vertical-align:1px;font-weight:600;letter-spacing:.3px}
+
+/* 发布节奏表 */
+.cad-table{width:100%;max-width:720px;border-collapse:collapse;font-size:12.5px;table-layout:fixed}
+.cad-table th:first-child,.cad-table td:first-child{width:86px}
+.cad-table td.num{padding-right:26px}
+.cad-table th,.cad-table td{border-bottom:1px solid #f0f2f5;padding:7px 8px;text-align:left}
+.cad-table th{color:#8a9099;font-weight:500;font-size:11.5px}
+.cad-table td.num{text-align:right;font-variant-numeric:tabular-nums}
+.cad-ok{color:#2f6fb5}
+.cad-low{color:#b3202a}
+.cad-warn-bar{background:#fbf1f2;border-left:2px solid #b3202a;padding:9px 12px;font-size:12.5px;color:#4a5058;margin-bottom:12px}
+
+/* ---------- 侧栏 / 筛选 折叠 ---------- */
+.fold-x{position:absolute;right:10px;top:20px;width:20px;height:20px;border:1px solid #e6e8ec;
+  background:#fff;color:#8a9099;border-radius:3px;cursor:pointer;font-size:13px;line-height:1;
+  display:flex;align-items:center;justify-content:center;padding:0}
+.fold-x:hover{color:#2f6fb5;border-color:#2f6fb5}
+.brand{position:relative}
+.side-open{position:fixed;left:10px;top:10px;z-index:8000;width:30px;height:30px;border:1px solid #e6e8ec;
+  background:#fff;border-radius:4px;cursor:pointer;font-size:14px;color:#4a5058;display:none;
+  align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(20,30,50,.08)}
+.side-open:hover{color:#2f6fb5;border-color:#2f6fb5}
+body.side-mini .side{width:0;flex:0 0 0;padding:0;overflow:hidden;border:none}
+body.side-mini .side-open{display:flex}
+body.side-mini .main{padding-left:0}
+
+.fold-f{border:1px solid #e6e8ec;background:#fff;color:#4a5058;font-size:12px;padding:4px 10px;
+  border-radius:3px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.fold-f:hover{color:#2f6fb5;border-color:#2f6fb5}
+.topbar.fold .dt,.topbar.fold .quick,.topbar.fold .range-custom,.topbar.fold #pfRow{display:none}
+.topbar.fold{padding-bottom:12px}
+
+/* ---------- 目标标题行 ---------- */
+.goals-h{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 8px;font-size:12px;color:#8a9099}
+.goals-h b{font-size:12.5px;color:#4a5058;font-weight:600}
+.goals-h code{background:#f0f2f5;padding:1px 4px;border-radius:3px;font-size:11px}
+
+/* ---------- 榜单爆款汇总条 ---------- */
+.hit-sum{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;
+  background:#fff;border:1px solid #eef0f3;border-radius:5px;padding:10px 14px;margin-bottom:14px;
+  font-size:12.5px;color:#4a5058}
+.hit-sum .hs-main b{color:#b3202a;font-weight:650}
+.hit-sum .hs-sub{font-size:11.5px;color:#a3aab4}
+
+/* ---------- 发布节奏补充 ---------- */
+.cad-ok-bar{background:#eef3f9;border-left:2px solid #2f6fb5;padding:9px 12px;font-size:12.5px;color:#4a5058;margin-bottom:12px}
+.cad-th-sub{font-size:10.5px;color:#c3ccd8;font-weight:400}
+.cad-sec-title{font-size:12.5px;color:#4a5058;font-weight:600;margin:16px 0 8px;padding-top:14px;border-top:1px solid #f0f2f5}
+
+/* 表头数值列与内容对齐（原来是表头左、数值右，看起来错位） */
+.cad-table th.num{text-align:right;padding-right:26px}
+/* 主题表现表列多，放宽到整幅，主题列给足宽度 */
+#topicTable .cad-table{max-width:none}
+#topicTable .cad-table th:first-child,
+#topicTable .cad-table td:first-child{width:120px}
+#topicTable .cad-table td:first-child{padding-left:8px}
+/* 节奏表只有两三个账号，收窄避免数字被拉得离表头太远 */
+#cadence .cad-table{max-width:620px}
+#cadence .cad-table td.num,#cadence .cad-table th.num{padding-right:18px}
