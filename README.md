@@ -261,8 +261,6 @@ python scripts/verify_data.py    # 校验，有错先别发
 如果你也在管多平台账号，欢迎在 issue 里说说你用它管了几个号、哪块不好用；某个平台改版导致采集失效，也欢迎提 issue。看板部分我能改，采集部分只能靠描述清楚现象。
 
 - GitHub：https://github.com/suqingliang01
-- Gitee：https://gitee.com/suqingliang
-
 ---
 
 ## 许可
